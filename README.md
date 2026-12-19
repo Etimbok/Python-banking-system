@@ -34,13 +34,6 @@ Project Structure
 - "login.py" – User authentication.
 - "transaction.py" – Banking transactions.
 
-How to Run
-
-1. Install Python 3.
-2. Download or clone this repository.
-3. Install any dependencies listed in "requirements.txt".
-4. Run "main.py".
-
 The SQLite database is managed by the application.
 
 Developer
